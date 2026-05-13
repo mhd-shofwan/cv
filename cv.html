@@ -1,0 +1,423 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV Professional</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            background: #f3f4f6;
+            color: #1f2937;
+            padding: 40px;
+        }
+
+        .toolbar {
+            max-width: 1000px;
+            margin: 0 auto 20px;
+            display: flex;
+            justify-content: flex-end;
+            gap: 10px;
+        }
+
+        .btn {
+            background: #111827;
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 10px;
+            cursor: pointer;
+            font-size: 14px;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+
+        .btn:hover {
+            background: #374151;
+        }
+
+        .cv-container {
+            max-width: 1000px;
+            margin: auto;
+            background: white;
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            border-radius: 20px;
+            overflow: hidden;
+            box-shadow: 0 10px 40px rgba(0, 0, 0, 0.08);
+        }
+
+        .sidebar {
+            background: #111827;
+            color: white;
+            padding: 40px 30px;
+        }
+
+        .profile {
+            text-align: center;
+            margin-bottom: 35px;
+        }
+
+        .profile img {
+            width: 140px;
+            height: 140px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255, 255, 255, 0.2);
+            margin-bottom: 15px;
+        }
+
+        .profile h1 {
+            font-size: 26px;
+            margin-bottom: 8px;
+        }
+
+        .profile p {
+            color: #d1d5db;
+            font-size: 14px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+        }
+
+        .section h2 {
+            font-size: 16px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            margin-bottom: 15px;
+            color: #93c5fd;
+        }
+
+        .section ul {
+            list-style: none;
+        }
+
+        .section ul li {
+            margin-bottom: 10px;
+            font-size: 14px;
+            line-height: 1.6;
+        }
+
+        .main {
+            padding: 45px;
+        }
+
+        .main-section {
+            margin-bottom: 35px;
+        }
+
+        .main-section h2 {
+            font-size: 22px;
+            margin-bottom: 18px;
+            color: #111827;
+            border-bottom: 2px solid #e5e7eb;
+            padding-bottom: 8px;
+        }
+
+        .card {
+            margin-bottom: 20px;
+        }
+
+        .card-header {
+            display: flex;
+            justify-content: space-between;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 8px;
+        }
+
+        .card h3 {
+            font-size: 18px;
+            color: #111827;
+        }
+
+        .card span {
+            font-size: 14px;
+            color: #6b7280;
+        }
+
+        .card p {
+            font-size: 15px;
+            line-height: 1.8;
+            color: #374151;
+        }
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+        }
+
+        .skill {
+            background: #e5e7eb;
+            padding: 8px 14px;
+            border-radius: 999px;
+            font-size: 14px;
+            font-weight: 500;
+        }
+
+        @media (max-width: 850px) {
+            body {
+                padding: 20px;
+            }
+
+            .cv-container {
+                grid-template-columns: 1fr;
+            }
+
+            .main {
+                padding: 30px;
+            }
+        }
+
+        @media print {
+            body {
+                background: white;
+                padding: 0;
+            }
+
+            .toolbar {
+                display: none;
+            }
+
+            .cv-container {
+                box-shadow: none;
+                border-radius: 0;
+                max-width: 100%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="toolbar">
+        <button class="btn" onclick="window.print()">Download / Save PDF</button>
+    </div>
+
+    <div class="cv-container">
+
+        <aside class="sidebar">
+            <div class="profile">
+                <img src="profile.jpg" alt="Profile Photo">
+                <h1>Shofwan Ar Rasyid</h1>
+                <p>Web Developer & IT Enthusiast</p>
+            </div>
+
+            <div class="section">
+                <h2>Kontak</h2>
+                <ul>
+                    <li>📧 mhdshofwanard@gmail.com</li>
+                    <li>📱 +62 853 8002 8919</li>
+                    <li>📍 Lampung, Indonesia</li>
+                    <li>🌐 github.com/mhd-shofwan</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Keahlian</h2>
+                <ul>
+                    <li>Frontend & Backend Web Development</li>
+                    <li>Database & System Management</li>
+                    <li>Networking</li>
+                    <li>Microsoft Office</li>
+                    <li>Google Workspace</li>
+                    <li>Git & GitHub</li>
+                </ul>
+            </div>
+
+            <div class="section">
+                <h2>Bahasa</h2>
+                <ul>
+                    <li>Bahasa Indonesia — Aktif</li>
+                    <li>Bahasa Inggris — Menengah</li>
+                    <li>Bahasa Arab — Menengah</li>
+                    <li>Bahasa Jerman — Dasar</li>
+                </ul>
+            </div>
+        </aside>
+
+        <main class="main">
+
+            <section class="main-section">
+                <h2>Tentang Saya</h2>
+                <p style="line-height:1.9; color:#374151;">
+                    Saya adalah seorang web developer yang fokus pada pengembangan aplikasi berbasis PHP,
+                    sistem informasi akademik, dashboard data, dan pengembangan antarmuka modern menggunakan
+                    Tailwind CSS. Memiliki minat besar pada pengembangan sistem yang efisien, scalable,
+                    dan mudah digunakan.
+                </p>
+            </section>
+
+            <section class="main-section">
+                <h2>Pengalaman</h2>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Staff Administrasi & IT Support</h3>
+                        <span>Juli 2024 - Sekarang</span>
+                    </div>
+
+                    <p>
+                        Bertugas dalam administrasi, pengelolaan data, dokumentasi,
+                        serta mendukung kebutuhan teknologi informasi di
+                        Sedekah Center Ulul Albab.
+                    </p>
+
+                    <p>
+                        Mengembangkan dan memelihara sistem administrasi berbasis web,
+                        dashboard pembayaran, serta sistem pendaftaran menggunakan
+                        PHP, MySQL, JavaScript, dan Tailwind CSS.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Freelance Web Developer</h3>
+                        <span>2022 - Sekarang</span>
+                    </div>
+
+                    <p>
+                        Membantu pembuatan website profil, landing page,
+                        dan aplikasi administrasi sederhana untuk kebutuhan
+                        UMKM dan pendidikan.
+                    </p>
+                </div>
+            </section>
+
+            <section class="main-section">
+                <h2>Pendidikan</h2>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Universitas Terbuka</h3>
+                        <span>2024 - Sekarang</span>
+                    </div>
+
+                    <p>
+                        S1 Sistem Informasi —
+                        Fokus pada pengembangan perangkat lunak,
+                        basis data, dan analisis sistem informasi.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>IDBC International German</h3>
+                        <span>2023 - 2024</span>
+                    </div>
+
+                    <p>
+                        Program Bahasa dan Literatur Jerman
+                        dengan fokus komunikasi dan bahasa asing.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Kampung IT IDBC</h3>
+                        <span>2022 - 2023</span>
+                    </div>
+
+                    <p>
+                        Program pelatihan pemrograman komputer,
+                        desain grafis, dan pengembangan website.
+                    </p>
+                </div>
+            </section>
+
+            <section class="main-section">
+                <h2>Project</h2>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Sistem Pendaftaran Santri Baru</h3>
+                    </div>
+
+                    <p>
+                        Sistem pendaftaran berbasis web menggunakan PHP Native dan MySQL
+                        dengan fitur validasi frontend-backend, pengelolaan data santri,
+                        dashboard statistik, dan administrasi akademik.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Aplikasi Manajemen Sedekah</h3>
+                    </div>
+
+                    <p>
+                        Aplikasi administrasi dan pengelolaan data sedekah
+                        dengan integrasi PHP dan Google Apps Script
+                        untuk otomatisasi dan pengolahan data.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>MySQL Repair Tools</h3>
+                    </div>
+
+                    <p>
+                        Tools berbasis Batch Script untuk membantu proses
+                        perbaikan, backup, dan maintenance database MySQL.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Website Profil & Blog Sekolah</h3>
+                    </div>
+
+                    <p>
+                        Pengembangan website informasi sekolah dan blog
+                        dengan desain responsif dan sistem manajemen konten sederhana.
+                    </p>
+                </div>
+
+                <div class="card">
+                    <div class="card-header">
+                        <h3>Website UMKM</h3>
+                    </div>
+
+                    <p>
+                        Pembuatan website profil usaha dan landing page
+                        untuk mendukung branding dan promosi UMKM.
+                    </p>
+                </div>
+            </section>
+
+            <section class="main-section">
+                <h2>Tools & Teknologi</h2>
+
+                <div class="skills">
+                    <div class="skill">PHP</div>
+                    <div class="skill">MySQL</div>
+                    <div class="skill">CodeIgniter</div>
+                    <div class="skill">Tailwind CSS</div>
+                    <div class="skill">Git & GitHub</div>
+                    <div class="skill">AWS</div>
+                    <div class="skill">Cloud Computing</div>
+                    <div class="skill">Google Apps Script</div>
+                    <div class="skill">Linux</div>
+                    <div class="skill">Microsoft Office</div>
+                </div>
+            </section>
+
+        </main>
+    </div>
+
+</body>
+
+</html>

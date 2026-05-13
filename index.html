@@ -1,0 +1,601 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CV - Shofwan Ar Rasyid</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+    <style>
+        :root {
+            --navy: #0f172a;
+            --blue: #2563eb;
+            --blue-soft: rgba(37, 99, 235, .12);
+            --white: #ffffff;
+            --bg: #f1f5f9;
+            --text: #0f172a;
+            --text-soft: #475569;
+            --border: #e2e8f0;
+            --shadow: 0 10px 30px rgba(15, 23, 42, .08);
+            --radius: 18px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Plus Jakarta Sans', sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            padding: 40px 20px;
+        }
+
+        .profile-img {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 4px solid rgba(255, 255, 255, .15);
+            margin-bottom: 20px;
+        }
+
+        .toolbar {
+            max-width: 1100px;
+            margin: auto auto 20px;
+            display: flex;
+            justify-content: flex-end;
+        }
+
+        .btn {
+            background: var(--blue);
+            color: white;
+            border: none;
+            padding: 14px 24px;
+            border-radius: 999px;
+            cursor: pointer;
+            font-weight: 700;
+            font-size: 14px;
+            transition: .2s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            opacity: .9;
+        }
+
+        .cv-wrapper {
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: 320px 1fr;
+            background: white;
+            border-radius: var(--radius);
+            overflow: hidden;
+            box-shadow: var(--shadow);
+        }
+
+        /* SIDEBAR */
+
+        .sidebar {
+            background: var(--navy);
+            color: white;
+            padding: 40px 30px;
+        }
+
+        .profile {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .avatar {
+            width: 130px;
+            height: 130px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #2563eb, #60a5fa);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin: auto auto 20px;
+            font-size: 42px;
+            font-weight: 800;
+        }
+
+        .profile h1 {
+            font-size: 28px;
+            line-height: 1.2;
+            margin-bottom: 10px;
+        }
+
+        .profile span {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 999px;
+            background: rgba(255, 255, 255, .1);
+            color: #bfdbfe;
+            font-size: 13px;
+            font-weight: 700;
+        }
+
+        .sidebar-section {
+            margin-bottom: 35px;
+        }
+
+        .sidebar-section h2 {
+            font-size: 13px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: #93c5fd;
+            margin-bottom: 18px;
+        }
+
+        .contact-list,
+        .info-list {
+            list-style: none;
+        }
+
+        .contact-list li,
+        .info-list li {
+            display: flex;
+            gap: 12px;
+            margin-bottom: 14px;
+            font-size: 14px;
+            line-height: 1.7;
+            color: rgba(255, 255, 255, .85);
+        }
+
+        .contact-list i {
+            color: #60a5fa;
+            width: 18px;
+            margin-top: 4px;
+        }
+
+        /* MAIN */
+
+        .main {
+            padding: 45px;
+        }
+
+        .section {
+            margin-bottom: 42px;
+        }
+
+        .section-title {
+            font-size: 14px;
+            text-transform: uppercase;
+            letter-spacing: 2px;
+            color: var(--blue);
+            margin-bottom: 22px;
+            font-weight: 800;
+        }
+
+        .about {
+            line-height: 1.9;
+            color: var(--text-soft);
+            border-left: 4px solid var(--blue);
+            padding-left: 18px;
+        }
+
+        /* TIMELINE */
+
+        .timeline {
+            display: flex;
+            flex-direction: column;
+            gap: 18px;
+        }
+
+        .timeline-card {
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            transition: .2s;
+        }
+
+        .timeline-card:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(0, 0, 0, .05);
+        }
+
+        .timeline-header {
+            display: flex;
+            justify-content: space-between;
+            gap: 20px;
+            flex-wrap: wrap;
+            margin-bottom: 10px;
+        }
+
+        .timeline-header h3 {
+            font-size: 18px;
+        }
+
+        .timeline-header span {
+            color: #64748b;
+            font-size: 14px;
+        }
+
+        .timeline-card p {
+            color: var(--text-soft);
+            line-height: 1.8;
+            font-size: 15px;
+        }
+
+        /* PROJECT */
+
+        .project-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 16px;
+        }
+
+        .project-card {
+            border: 1px solid var(--border);
+            border-radius: 14px;
+            padding: 20px;
+            transition: .2s;
+        }
+
+        .project-card:hover {
+            transform: translateY(-3px);
+            box-shadow: 0 10px 25px rgba(0, 0, 0, .06);
+        }
+
+        .project-card i {
+            width: 46px;
+            height: 46px;
+            border-radius: 12px;
+            background: var(--blue-soft);
+            color: var(--blue);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            margin-bottom: 14px;
+            font-size: 18px;
+        }
+
+        .project-card h3 {
+            font-size: 16px;
+            margin-bottom: 8px;
+        }
+
+        .project-card p {
+            font-size: 14px;
+            line-height: 1.7;
+            color: var(--text-soft);
+        }
+
+        /* SKILLS */
+
+        .skills {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 12px;
+        }
+
+        .skill {
+            padding: 10px 16px;
+            border-radius: 999px;
+            background: #eff6ff;
+            color: var(--blue);
+            font-size: 14px;
+            font-weight: 600;
+        }
+
+        /* RESPONSIVE */
+
+        @media(max-width: 850px) {
+            .cv-wrapper {
+                grid-template-columns: 1fr;
+            }
+
+            .main {
+                padding: 35px 25px;
+            }
+        }
+
+        @media print {
+            body {
+                padding: 0;
+                background: white;
+            }
+
+            .toolbar {
+                display: none;
+            }
+
+            .cv-wrapper {
+                max-width: 100%;
+                border-radius: 0;
+                box-shadow: none;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="toolbar">
+        <button class="btn" onclick="window.print()">
+            Download / Save PDF
+        </button>
+    </div>
+
+    <div class="cv-wrapper">
+
+        <!-- SIDEBAR -->
+
+        <aside class="sidebar">
+
+            <div class="profile">
+                <img src="profile.jpg" alt="Profile Photo" class="profile-img">
+
+                <h1>Muhammad Shofwan Ar Rasyid</h1>
+
+                <span>Fullstack Web Developer & IT Support</span>
+            </div>
+
+            <div class="sidebar-section">
+                <h2>Kontak</h2>
+
+                <ul class="contact-list">
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <span>mhdshofwanard@gmail.com</span>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <span>+62 853 8002 8919</span>
+                    </li>
+
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        <span>Lampung, Indonesia</span>
+                    </li>
+
+                    <li>
+                        <i class="fa-brands fa-github"></i>
+                        <span>github.com/mhd-shofwan</span>
+                    </li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h2>Keahlian</h2>
+
+                <ul class="info-list">
+                    <li>Frontend & Backend Web Development</li>
+                    <li>Database & System Management</li>
+                    <li>Automation & Scripting</li>
+                    <li>Networking</li>
+                    <li>Google Workspace</li>
+                    <li>Microsoft Office</li>
+                    <li>Git & GitHub</li>
+                </ul>
+            </div>
+
+            <div class="sidebar-section">
+                <h2>Bahasa</h2>
+
+                <ul class="info-list">
+                    <li>Bahasa Indonesia — Aktif</li>
+                    <li>Bahasa Inggris — Menengah</li>
+                    <li>Bahasa Arab — Menengah</li>
+                    <li>Bahasa Jerman — Dasar</li>
+                </ul>
+            </div>
+
+        </aside>
+
+        <!-- MAIN -->
+
+        <main class="main">
+
+            <!-- ABOUT -->
+
+            <section class="section">
+                <div class="section-title">Tentang Saya</div>
+
+                <p class="about">
+                    Saya adalah seorang web developer dan IT support yang berfokus pada
+                    pengembangan aplikasi berbasis web, pengelolaan sistem informasi,
+                    dan otomatisasi administrasi digital. Memiliki pengalaman dalam
+                    membangun sistem akademik, dashboard data, serta aplikasi administrasi
+                    menggunakan PHP, MySQL, JavaScript, dan teknologi web modern.
+                </p>
+            </section>
+
+            <!-- EXPERIENCE -->
+
+            <section class="section">
+                <div class="section-title">Pengalaman</div>
+
+                <div class="timeline">
+
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <h3>Staff Administrasi & IT Support</h3>
+                            <span>Juli 2024 - Sekarang</span>
+                        </div>
+
+                        <p>
+                            Bertugas dalam administrasi, pengelolaan data, dokumentasi,
+                            serta mendukung kebutuhan teknologi informasi di
+                            Sedekah Center Ulul Albab.
+                        </p>
+
+                        <br>
+
+                        <p>
+                            Mengembangkan dan memelihara sistem administrasi berbasis web,
+                            dashboard pembayaran, serta sistem pendaftaran menggunakan
+                            PHP, MySQL, JavaScript, dan Tailwind CSS.
+                        </p>
+                    </div>
+
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <h3>Freelance Web Developer</h3>
+                            <span>2022 - Sekarang</span>
+                        </div>
+
+                        <p>
+                            Membantu pembuatan website profil, landing page,
+                            dan aplikasi administrasi sederhana untuk kebutuhan
+                            UMKM dan pendidikan.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- EDUCATION -->
+
+            <section class="section">
+                <div class="section-title">Pendidikan</div>
+
+                <div class="timeline">
+
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <h3>Universitas Terbuka</h3>
+                            <span>2024 - Sekarang</span>
+                        </div>
+
+                        <p>
+                            S1 Sistem Informasi —
+                            Fokus pada pengembangan perangkat lunak,
+                            basis data, dan analisis sistem informasi.
+                        </p>
+                    </div>
+
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <h3>IDBC International German</h3>
+                            <span>2023 - 2024</span>
+                        </div>
+
+                        <p>
+                            Program Bahasa dan Literatur Jerman
+                            dengan fokus komunikasi dan bahasa asing.
+                        </p>
+                    </div>
+
+                    <div class="timeline-card">
+                        <div class="timeline-header">
+                            <h3>Kampung IT IDBC</h3>
+                            <span>2022 - 2023</span>
+                        </div>
+
+                        <p>
+                            Program pelatihan pemrograman komputer,
+                            desain grafis, dan pengembangan website.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- PROJECT -->
+
+            <section class="section">
+                <div class="section-title">Project</div>
+
+                <div class="project-grid">
+
+                    <div class="project-card">
+                        <i class="fa-solid fa-user-graduate"></i>
+
+                        <h3>Sistem Pendaftaran Santri Baru</h3>
+
+                        <p>
+                            Sistem pendaftaran berbasis web menggunakan PHP Native
+                            dan MySQL dengan dashboard statistik dan administrasi akademik.
+                        </p>
+                    </div>
+
+                    <div class="project-card">
+                        <i class="fa-solid fa-hand-holding-heart"></i>
+
+                        <h3>Aplikasi Manajemen Sedekah</h3>
+
+                        <p>
+                            Aplikasi administrasi dan pengelolaan data sedekah
+                            dengan integrasi PHP dan Google Apps Script.
+                        </p>
+                    </div>
+
+                    <div class="project-card">
+                        <i class="fa-solid fa-database"></i>
+
+                        <h3>MySQL Repair Tools</h3>
+
+                        <p>
+                            Tools berbasis Batch Script untuk backup,
+                            repair, dan maintenance database MySQL.
+                        </p>
+                    </div>
+
+                    <div class="project-card">
+                        <i class="fa-solid fa-school"></i>
+
+                        <h3>Website Profil & Blog Sekolah</h3>
+
+                        <p>
+                            Website informasi sekolah dengan desain responsif
+                            dan sistem manajemen konten sederhana.
+                        </p>
+                    </div>
+
+                    <div class="project-card">
+                        <i class="fa-solid fa-store"></i>
+
+                        <h3>Website UMKM</h3>
+
+                        <p>
+                            Website profil usaha dan landing page
+                            untuk kebutuhan branding dan promosi UMKM.
+                        </p>
+                    </div>
+
+                </div>
+            </section>
+
+            <!-- TOOLS -->
+
+            <section class="section">
+                <div class="section-title">Tools & Teknologi</div>
+
+                <div class="skills">
+                    <div class="skill">PHP</div>
+                    <div class="skill">JavaScript</div>
+                    <div class="skill">MySQL</div>
+                    <div class="skill">CodeIgniter</div>
+                    <div class="skill">Tailwind CSS</div>
+                    <div class="skill">Git & GitHub</div>
+                    <div class="skill">AWS</div>
+                    <div class="skill">Cloud Computing</div>
+                    <div class="skill">Google Apps Script</div>
+                    <div class="skill">Linux</div>
+                    <div class="skill">REST API</div>
+                    <div class="skill">Microsoft Office</div>
+                </div>
+            </section>
+
+        </main>
+
+    </div>
+
+</body>
+
+</html>
